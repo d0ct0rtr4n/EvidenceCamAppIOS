@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Blue circular background -->
+  <circle cx="256" cy="256" r="256" fill="#2962FF"/>
+
+  <!-- White eye shape with pointed ends -->
+  <path d="M76 256 Q166 156 256 156 Q346 156 436 256 Q346 356 256 356 Q166 356 76 256 Z" fill="#FFFFFF"/>
+
+  <!-- Blue iris -->
+  <circle cx="256" cy="256" r="70" fill="#2962FF"/>
+</svg>
